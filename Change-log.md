@@ -1,3 +1,7 @@
+### v1.4.5
+
+* Fixed  [#2: Add AnimationLoaded attached event](https://github.com/thomaslevesque/WpfAnimatedGif/issues/2)
+
 ### v1.4.4
 
 * Fixed [#1577: Image fails to render if first frame is not a full frame](https://wpfanimatedgif.codeplex.com/workitem/1577)
