@@ -140,4 +140,6 @@ If you intend to control the animation manually, you probably don't want it to s
        gif:ImageBehavior.AutoStart="False" />
 ```
 
-There is also a `CurrentFrameChanged` event that you can use to be notified when the current frame has changed (in order to show a progress bar, for instance).
+There is also a `CurrentFrameChanged` attached event that you can use to be notified when the current frame has changed (in order to show a progress bar, for instance).
+
+Note: `GetAnimationController` will return null if the animation is not yet fully loaded; you can be notified of when the animation is done loading by subscribing to the `AnimationLoaded` attached event.

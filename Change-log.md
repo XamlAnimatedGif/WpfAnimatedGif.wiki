@@ -1,3 +1,7 @@
+### v1.4.6
+
+* Fixed [#3: AnimationLoaded event not fired for non-animated image](https://github.com/thomaslevesque/WpfAnimatedGif/issue/3)
+
 ### v1.4.5
 
 * Fixed  [#2: Add AnimationLoaded attached event](https://github.com/thomaslevesque/WpfAnimatedGif/issues/2)
