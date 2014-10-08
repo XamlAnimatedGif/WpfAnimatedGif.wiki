@@ -56,7 +56,7 @@ Valid values for this property include:
 - a fixed number of iterations
 - a duration specified in days, minutes, seconds, and fractional seconds
 
-The default value is `0x`, which means it will use the repeat count from the GIF metadata (using the Netscape Application Block). If no repeat count is specified in the image metadata, the animation will run forever.
+The default value is `0x`, which means it will use the repeat count from the GIF metadata (using the Netscape Application Block). If no repeat count is specified in the image metadata, the animation will run only once.
 
 (see the [`RepeatBehavior` documentation on MSDN](http://msdn.microsoft.com/en-us/library/system.windows.media.animation.repeatbehavior) for more details)
 
