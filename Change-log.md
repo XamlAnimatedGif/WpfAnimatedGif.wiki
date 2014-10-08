@@ -1,3 +1,7 @@
+### v1.4.8
+
+- Fixed bug in ImageAnimationController finalizer
+
 ### v1.4.7
 
 - Animation caching to improve performance
