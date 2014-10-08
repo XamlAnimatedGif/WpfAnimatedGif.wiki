@@ -1,8 +1,3 @@
-### v1.4.7
-
-- Animation caching to improve performance
-- Fixed possible memory leak
-
 ### v1.4.6
 
 * Fixed [#3: AnimationLoaded event not fired for non-animated image](https://github.com/thomaslevesque/WpfAnimatedGif/issue/3)
