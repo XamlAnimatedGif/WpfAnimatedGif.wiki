@@ -1,11 +1,19 @@
+### v1.4.10
+
+* Fixed [#9: Animation doesn't restart when the Image control is unloaded and reloaded](https://github.com/thomaslevesque/WpfAnimatedGif/issue/9)
+
+### v1.4.9
+
+* Fixed [#5: Memory/GDI leak](https://github.com/thomaslevesque/WpfAnimatedGif/issue/5)
+
 ### v1.4.8
 
-- Fixed bug in ImageAnimationController finalizer
+* Fixed bug in ImageAnimationController finalizer
 
 ### v1.4.7
 
-- Animation caching to improve performance
-- Fixed possible memory leak
+* Animation caching to improve performance
+* Fixed possible memory leak
 
 ### v1.4.6
 
