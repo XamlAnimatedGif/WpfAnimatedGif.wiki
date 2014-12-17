@@ -1,3 +1,7 @@
+### v1.4.11
+
+* Fixed [#11: Image is not cleared when setting AnimatedSource to null](https://github.com/thomaslevesque/WpfAnimatedGif/issue/11)
+
 ### v1.4.10
 
 * Fixed [#9: Animation doesn't restart when the Image control is unloaded and reloaded](https://github.com/thomaslevesque/WpfAnimatedGif/issue/9)
