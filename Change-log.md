@@ -1,3 +1,7 @@
+### v1.4.12
+
+* Fixed #11 again for the case of a non-animated image
+
 ### v1.4.11
 
 * Fixed [#11: Image is not cleared when setting AnimatedSource to null](https://github.com/thomaslevesque/WpfAnimatedGif/issue/11)
