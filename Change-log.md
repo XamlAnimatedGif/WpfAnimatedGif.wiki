@@ -1,3 +1,11 @@
+### v1.4.14
+
+* Fixed crash caused by AnimatedSource being changed to the same value (thanks to @BlackOverlord666)
+
+### v1.4.13
+
+* Fixed issue where the Play method had no effect if called immediately after setting the AnimatedSource
+
 ### v1.4.12
 
 * Fixed #11 again for the case of a non-animated image
