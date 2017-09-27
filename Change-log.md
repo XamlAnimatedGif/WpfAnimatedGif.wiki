@@ -1,3 +1,7 @@
+### v1.4.15
+
+* Fixed GDI handle leak (thanks to @LordRiffRaff) (#22)
+
 ### v1.4.14
 
 * Fixed crash caused by AnimatedSource being changed to the same value (thanks to @BlackOverlord666)
