@@ -1,3 +1,7 @@
+### v1.4.16
+
+* Fixed issue where animation was not starting (thanks to @MattyBoy4444) (#43)
+
 ### v1.4.15
 
 * Fixed GDI handle leak (thanks to @LordRiffRaff) (#22)
