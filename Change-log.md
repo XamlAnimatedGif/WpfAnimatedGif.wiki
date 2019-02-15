@@ -1,3 +1,11 @@
+### v1.4.18
+
+* Pause/Resume GIF on image visibility changed (thanks to @khersonIT) (#37)
+
+### v1.4.17
+
+* Fixed issue with relative URIs (#48)
+
 ### v1.4.16
 
 * Fixed issue where animation was not starting (thanks to @MattyBoy4444) (#43)
