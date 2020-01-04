@@ -1,4 +1,4 @@
-For newer versions, see [Releases](https://github.com/XamlAnimatedGif/WpfAnimatedGif/releases)
+This is the change log for versions up to 1.4.18. For newer versions, see [Releases](https://github.com/XamlAnimatedGif/WpfAnimatedGif/releases)
 
 ### v1.4.18
 
