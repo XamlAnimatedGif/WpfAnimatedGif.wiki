@@ -1,3 +1,5 @@
+For newer versions, see [Releases](https://github.com/XamlAnimatedGif/WpfAnimatedGif/releases)
+
 ### v1.4.18
 
 * Pause/Resume GIF on image visibility changed (thanks to @khersonIT) (#37)
